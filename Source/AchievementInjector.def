@@ -1,0 +1,7 @@
+; Import definition for Achievement Injector's SKSE plugin.
+; Used only to build an import library, so AchievementInjectorChargeMeterFix.dll has a hard
+; load-time dependency on AchievementInjector.dll. Contains no code from Achievement Injector.
+; The import is renamed (AI_SKSEPlugin_Version) so it doesn't clash with this plugin's own export.
+LIBRARY AchievementInjector.dll
+EXPORTS
+    AI_SKSEPlugin_Version DATA == SKSEPlugin_Version
